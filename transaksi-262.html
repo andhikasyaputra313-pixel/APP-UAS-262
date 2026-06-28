@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaksi - History Vault</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>History Vault</h1>
+            <p>"Repositori Arsip dan Kronik Sejarah"</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-container">
+            <a href="home-262.html">Beranda</a>
+            <a href="profile-262.html">Profile</a>
+            <a href="transaksi-262.html" class="active-nav">Transaksi</a>
+            <a href="index.html">Login</a>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div id="halaman-transaksi">
+            <div class="transaction-container">
+                <div class="form-section">
+                    <h2>Input Transaksi Buku</h2>
+                    <p class="subtitle">Pilih buku dari daftar di bawah ini atau ketik manual.</p>
+                    
+                    <div class="mini-catalog-section">
+                        <div class="mini-grid">
+                            <div class="mini-card" onclick="pilihBuku('KRONIK PERANG SAUDARA DALAM SEJARAH KERAJAAN DI JAWA (1292-1757)', 85000)">
+                                <img src="assets/book1.jpg" alt="Thumb 1" class="mini-cover">
+                                <div class="mini-info">
+                                    <h4>KRONIK PERANG SAUDARA DALAM SEJARAH KERAJAAN DI JAWA (1292-1757)</h4>
+                                    <p>Rp 85.000</p>
+                                </div>
+                            </div>
+                            <div class="mini-card" onclick="pilihBuku('Sejarah Sumatera', 95000)">
+                                <img src="assets/book2.jpg" alt="Thumb 2" class="mini-cover">
+                                <div class="mini-info">
+                                    <h4>Sejarah Sumatera</h4>
+                                    <p>Rp 95.000</p>
+                                </div>
+                            </div>
+                            <div class="mini-card" onclick="pilihBuku('SEJARAH RUNTUHNYA SRIWIJAYA DAN MAJAPAHIT', 75000)">
+                                <img src="assets/book3.jpg" alt="Thumb 3" class="mini-cover">
+                                <div class="mini-info">
+                                    <h4>SEJARAH RUNTUHNYA SRIWIJAYA DAN MAJAPAHIT</h4>
+                                    <p>Rp 75.000</p>
+                                </div>
+                            </div>
+                            <div class="mini-card" onclick="pilihBuku('Babel', 80000)">
+                                <img src="assets/book4.jpg" alt="Thumb 4" class="mini-cover">
+                                <div class="mini-info">
+                                    <h4>Babel</h4>
+                                    <p>Rp 80.000</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="formTransaksi">
+                        <div class="input-group">
+                            <label for="judulBuku">Judul Buku / Literatur</label>
+                            <input type="text" id="judulBuku" placeholder="Contoh: KRONIK PERANG SAUDARA...">
+                        </div>
+                        
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label for="jumlah">Jumlah (Qty)</label>
+                                <input type="number" id="jumlah" placeholder="0">
+                            </div>
+                            <div class="input-group">
+                                <label for="harga">Harga Satuan (Rp)</label>
+                                <input type="number" id="harga" placeholder="Contoh: 75000">
+                            </div>
+                        </div>
+
+                        <button type="button" class="btn-primary" onclick="tambahTransaksi()">➕ Tambah ke Daftar</button>
+                    </form>
+                </div>
+
+                <div class="table-section">
+                    <h2>Daftar Transaksi</h2>
+                    <div class="table-wrapper">
+                        <table id="tabelTransaksi">
+                            <thead>
+                                <tr>
+                                    <th>No</th>
+                                    <th>Judul Buku</th>
+                                    <th>Qty</th>
+                                    <th>Harga/Item</th>
+                                    <th>Total Biaya</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

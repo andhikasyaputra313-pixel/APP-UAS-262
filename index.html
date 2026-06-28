@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - History Vault</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>History Vault</h1>
+            <p>"Repositori Arsip dan Kronik Sejarah"</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-container">
+            <a href="home-262.html">Beranda</a>
+            <a href="profile-262.html">Profile</a>
+            <a href="transaksi-262.html">Transaksi</a>
+            <a href="index.html" class="active-nav">Login</a>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div id="halaman-login">
+            <div class="login-wrapper">
+                <div class="login-card">
+                    <div class="login-header">
+                        <h2>Pintu Masuk Administrator</h2>
+                        <p>Masukkan kredensial sistem informasi Anda</p>
+                    </div>
+                    <form id="formLogin">
+                        <div class="input-group">
+                            <label>Username</label>
+                            <input type="text" id="username" placeholder="Ketik username...">
+                        </div>
+                        <div class="input-group">
+                            <label>Password</label>
+                            <input type="password" id="password" placeholder="Ketik password...">
+                        </div>
+                        <button type="button" class="btn-primary btn-block" onclick="validasiLogin()">Verifikasi Akses &rarr;</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
